@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人作品集网站：展示精选作品、文章与个人介绍，欢迎来信交流。">
+  <title>个人作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#top">作品集</a>
+      <ul class="nav-links">
+        <li><a class="nav-link active" href="#hero">首页</a></li>
+        <li><a class="nav-link" href="#projects">作品</a></li>
+        <li><a class="nav-link" href="#moments">动态</a></li>
+        <li><a class="nav-link" href="#about">关于</a></li>
+        <li><a class="nav-link" href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-media">
+          <img class="hero-avatar" src="assets/images/avatar.svg" alt="头像">
+        </div>
+        <div class="hero-copy">
+          <h1 class="hero-name" data-field="profile.name"></h1>
+          <p class="hero-tagline" data-field="profile.tagline"></p>
+          <p class="hero-bio" data-field="profile.bio"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看作品</a>
+            <a class="btn btn-ghost" href="#contact">联系我</a>
+          </div>
+        </div>
+      </div>
+      <p class="hero-hint">向下还有作品与动态 ↓</p>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">作品</h2>
+        <p class="section-sub">SELECTED WORKS</p>
+        <div id="project-grid" class="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="moments" class="section">
+      <div class="container">
+        <h2 class="section-title">动态</h2>
+        <p class="section-sub">MOMENTS</p>
+        <div id="moment-list" class="moment-list"></div>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="container">
+        <h2 class="section-title">文章</h2>
+        <p class="section-sub">LONG-FORM</p>
+        <div id="article-list" class="article-list"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-bio">
+            <h2 class="section-title">关于</h2>
+            <p class="about-text" data-field="profile.bioLong"></p>
+          </div>
+          <div id="skills-groups" class="skills-groups"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">联系</h2>
+        <p class="contact-hint">欢迎来信交流，我会尽快回复。</p>
+        <a id="contact-email" class="contact-email" data-field="profile.email"></a>
+        <div id="social-links" class="social-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-copyright" data-field="footer.copyright"></p>
+      <p class="footer-sources">页面图片与图标素材来源及授权说明见 README.md</p>
+    </div>
+  </footer>
+
+  <div id="article-modal" class="modal" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-body">
+      <button class="modal-close" aria-label="关闭">✕</button>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-meta" class="modal-meta"></p>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "profile": {
+    "name": "陈默",
+    "title": "前端工程师 / 交互设计",
+    "tagline": "把复杂的产品，做得简单一点",
+    "bio": "五年前端经验，做过协作工具、编辑器和数据可视化。相信好界面一半是设计出来的，一半是写出来的。",
+    "bioLong": "做过的东西杂：实时协作白板、数据可视化大屏、命令行笔记工具。共同的倾向是：界面要克制，交互要诚实，细节要经得起放大看。\n\n技术栈以 TypeScript + Vue 为主，也写 Node 后端和一点 Rust。业余写随笔，记录产品思考与工具流。\n\n目前关注本地优先软件、AI 辅助编程的工程化，以及怎么把设计稿更快地变成可运行的原型。",
+    "avatar": "assets/images/avatar.svg",
+    "email": "chenmo@example.com",
+    "socials": [
+      { "name": "GitHub", "url": "https://github.com/", "icon": "github" },
+      { "name": "知乎", "url": "https://www.zhihu.com/", "icon": "pen" },
+      { "name": "Bilibili", "url": "https://www.bilibili.com/", "icon": "play" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "title": "FlowBoard 协作白板",
+      "category": "Web 应用",
+      "year": "2025",
+      "cover": "assets/images/project-1.svg",
+      "tags": ["Vue", "WebSocket", "Canvas"],
+      "summary": "多人实时协作的白板：手绘、便签、演示模式，打开就能用。",
+      "role": "前端架构、实时同步层与全部界面实现",
+      "outcome": "上线半年 3000+ 周活，次日留存 42%",
+      "links": [
+        { "label": "演示", "url": "https://example.com/flowboard" },
+        { "label": "源码", "url": "https://github.com/example/flowboard" }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "城市空气质量图谱",
+      "category": "数据可视化",
+      "year": "2024",
+      "cover": "assets/images/project-2.svg",
+      "tags": ["D3.js", "TypeScript"],
+      "summary": "把 40 个监测站的实时数据，画成一张会呼吸的地图。",
+      "role": "图表组件设计与数据管道",
+      "links": [
+        { "label": "演示", "url": "https://example.com/air-map" }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "md-cli 笔记工具",
+      "category": "开源工具",
+      "year": "2026",
+      "cover": "assets/images/project-3.svg",
+      "tags": ["React", "CLI"],
+      "summary": "在命令行里写 Markdown：本地优先、git 友好、永不锁定。",
+      "role": "独立设计与开发",
+      "outcome": "GitHub 200+ star",
+      "links": []
+    }
+  ],
+  "moments": [
+    {
+      "id": "m1",
+      "date": "2026-11-28",
+      "tags": ["近况"],
+      "content": "在折腾一个把设计稿自动转成组件代码的小工具，进展不错，年底整理成文章发出来。"
+    },
+    {
+      "id": "m2",
+      "date": "2026-12-02",
+      "tags": ["想法"],
+      "content": "越来越觉得个人主页不是作品陈列馆，而是一个持续更新的现场——记录比展示更重要。"
+    },
+    {
+      "id": "m3",
+      "date": "2026-12-04",
+      "tags": ["推荐"],
+      "content": "《卡片笔记写作法》读完了，推荐给所有觉得「没东西可写」的朋友。写作不是灵感问题，是流程问题。"
+    }
+  ],
+  "skills": {
+    "groups": [
+      {
+        "name": "前端开发",
+        "items": [
+          { "name": "HTML / CSS", "level": 92 },
+          { "name": "JavaScript", "level": 88 },
+          { "name": "Vue / React", "level": 85 }
+        ]
+      },
+      {
+        "name": "设计",
+        "items": [
+          { "name": "UI 设计", "level": 80 },
+          { "name": "插画", "level": 65 }
+        ]
+      },
+      {
+        "name": "工具与流程",
+        "items": [
+          { "name": "Git", "level": 90 },
+          { "name": "Linux", "level": 70 }
+        ]
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "a1",
+      "title": "把个人主页改成单页 JSON 驱动的三个理由",
+      "date": "2026-05-01",
+      "tags": ["随笔"],
+      "summary": "为什么我把博客、作品集和简历，塞进了同一个 profile.json。",
+      "content": "维护三个系统（博客、作品集、简历页）的成本，越来越大于内容本身的价值。每次更新都要改三处，迟早会漏。\n\n改成 JSON 驱动之后，页面只是渲染器，内容是数据。写一篇随笔只需要改一个文件，三个页面同时更新。\n\n代价是失去了一点 CMS 的便利，换来完全的掌控权和零后端。对于内容量不大的人来说，这是笔划算的买卖。"
+    },
+    {
+      "id": "a2",
+      "title": "CSS Grid 之后，我删掉了 80% 的媒体查询",
+      "date": "2026-06-12",
+      "tags": ["前端", "教程"],
+      "summary": "现代布局让响应式从「适配」变成了「构图」。",
+      "content": "以前做响应式靠媒体查询切换布局，页面是几套断点拼起来的。现在用 Grid 的 auto-fit 与 minmax，一套规则自适应列数，媒体查询只用来调字号和间距。\n\n结论：布局问题优先用布局解决，查询留给真正的差异。这篇记录了迁移过程里几个容易踩的坑。"
+    },
+    {
+      "id": "a3",
+      "title": "工具越高级，品味越重要",
+      "date": "2026-09-20",
+      "tags": ["思考"],
+      "summary": "AI 能写代码之后，前端工程师剩下什么？",
+      "content": "工具降低了实现的门槛，但没有降低判断的门槛。做什么、不做什么、什么算好，这些判断反而更值钱了。\n\n我的结论是：把重复劳动交给工具，把时间花在品味上——动效的节奏、留白的分寸、信息的层级。这些是工具替不了的。"
+    }
+  ],
+  "footer": {
+    "copyright": "© 2026 陈默 · 用一个 JSON 维护的现场",
+    "note": "图片与图标素材来源及授权见 README.md"
+  }
+}
