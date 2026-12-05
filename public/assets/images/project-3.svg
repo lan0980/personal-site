@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="开源工具项目封面占位图">
+  <rect width="640" height="400" fill="#EEF0FE"/>
+  <rect x="96" y="88" width="448" height="224" rx="16" fill="#23262E"/>
+  <path d="M144 152l-28 28 28 28" stroke="#7C84F5" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 200h62" stroke="#FF6B5B" stroke-width="8" stroke-linecap="round"/>
+  <rect x="144" y="228" width="28" height="8" rx="4" fill="#7C84F5"/>
+  <rect x="144" y="248" width="120" height="8" rx="4" fill="#3A45D4"/>
+  <circle cx="512" cy="112" r="12" fill="#FF6B5B"/>
+</svg>
